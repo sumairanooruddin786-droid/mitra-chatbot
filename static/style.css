@@ -1,0 +1,14 @@
+*{box-sizing:border-box}html,body{height:100%}
+body{margin:0;display:flex;flex-direction:column;height:100dvh;background:#fff6ec;color:#2b1b3d;font:16px/1.6 Karla,sans-serif}
+header{display:flex;flex-wrap:wrap;gap:10px;align-items:center;background:#5b2a86;color:#fff;padding:10px max(14px,calc((100% - 820px)/2))}
+h1{font:700 30px "Baloo 2",cursive;margin:0 auto 0 0}
+button,select{font:700 14px Karla,sans-serif;border:2px solid #2b1b3d;border-radius:99px;padding:7px 15px;background:#fff;color:#2b1b3d;cursor:pointer}
+button:disabled{opacity:.5;cursor:wait}:focus-visible{outline:3px solid #ff9f1c;outline-offset:2px}
+main,footer{width:min(850px,100%);margin:auto;padding:14px}
+main{flex:1;overflow-y:auto;display:flex;flex-direction:column;gap:12px;margin-block:0}
+.msg{max-width:82%;padding:12px 17px;border:2px solid #2b1b3d;border-radius:18px;white-space:pre-wrap;overflow-wrap:anywhere;box-shadow:3px 3px 0 #2b1b3d;background:#fff}
+.user{align-self:flex-end;background:#ffd166}.assistant{align-self:flex-start}.error{align-self:flex-start;background:#ffd6d1}
+#ideas{display:flex;gap:8px;overflow-x:auto;padding-bottom:10px}#ideas button{white-space:nowrap}
+form{display:flex;gap:10px}textarea{flex:1;resize:none;font:inherit;border:2px solid #2b1b3d;border-radius:16px;padding:10px 14px}
+form button{background:#ff7a3d}
+code,pre{font-family:Consolas,monospace;background:#f1e9fa;border-radius:6px}code{padding:1px 5px}pre{padding:10px;margin:6px 0;overflow-x:auto;white-space:pre}

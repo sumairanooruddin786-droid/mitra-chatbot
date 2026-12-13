@@ -1,0 +1,14 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Mitra: AI Chatbot</title>
+<link href="https://fonts.googleapis.com/css2?family=Baloo+2:wght@700&family=Karla:wght@400;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}"></head><body>
+<header><h1>Mitra</h1>
+  <label>Answer style <select id="mode"><option value="normal">Normal</option><option value="simple">Simple</option><option value="detailed">Detailed</option></select></label>
+  <button id="export">Save chat</button><button id="new">New chat</button></header>
+<main id="chat" aria-live="polite"></main>
+<footer>
+  <div id="ideas"><button>Explain Python functions</button><button>Give me 3 AI project ideas</button><button>Help me write a polite email</button></div>
+  <form id="form"><textarea id="input" rows="2" maxlength="4000" placeholder="Ask Mitra anything" aria-label="Your message"></textarea><button>Send</button></form>
+</footer>
+<script src="{{ url_for('static', filename='script.js') }}"></script></body></html>
